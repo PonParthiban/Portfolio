@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Pneumonia_detection",
+    "desc": "Flask + Keras X-ray classifier with upload & predict.",
+    "tech": ["Flask", "Keras", "Python"],
+    "link": "https://github.com/PonParthiban/Pneumonia_detection",
+    "icon": "/assets/images/projects/pneumonia.png"
+  },
+  {
+    "title": "Desktop_Assistant",
+    "desc": "Python desktop assistant (automation, voice support).",
+    "tech": ["Python"],
+    "link": "https://github.com/PonParthiban/Desktop_Ass",
+    "icon": "/assets/images/projects/assistant.png"
+  },
+  {
+    "title": "Ping_Pong_Game",
+    "desc": "Python ping pong arcade game.",
+    "tech": ["Python"],
+    "link": "https://github.com/PonParthiban/Ping_Pong_Game",
+    "icon": "/assets/images/projects/pingpong.png"
+  },
+  {
+    "title": "Gif_maker",
+    "desc": "Python tool for creating GIFs.",
+    "tech": ["Python"],
+    "link": "https://github.com/PonParthiban/Gif_maker",
+    "icon": "/assets/images/projects/gifmaker.png"
+  },
+  {
+    "title": "Queue_Management",
+    "desc": "Queue management system for efficient customer handling.",
+    "tech": ["Flask", "Python", "HTML", "CSS"],
+    "link": "https://github.com/PonParthiban/Queue_Management",
+    "icon": "/assets/images/projects/queue.png"
+  }
+]
