@@ -13,22 +13,28 @@ const InventoryGrid = () => {
       .catch((error) => console.error("Error loading projects:", error));
   }, []);
 
-  return (
-    <div
-      id="projects"
-      className="bg-[#0e0e1a] p-6 rounded-lg shadow-lg border-2 border-neon-green"
-    >
-      <h2 className="text-2xl font-bold text-neon-green mb-4 font-pixel">
+  return motion(
+    "div",
+    {
+      id: "projects",
+      className:
+        "bg-[#0e0e1a] p-10 rounded-xl shadow-2xl border-4 border-neon-green max-w-6xl mx-auto font-pixel",
+    },
+    <>
+      <h2 className="text-3xl font-bold text-neon-green mb-8 text-center">
         Inventory
       </h2>
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-        {projects.map((project, index) => (
-          <motion.div
-            key={index}
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-          >
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6">
+        {projects.map((project, index) =>
+          motion(
+            "div",
+            {
+              key: index,
+              initial: { opacity: 0, scale: 0.9 },
+              animate: { opacity: 1, scale: 1 },
+              transition: { duration: 0.5, delay: index * 0.1 },
+              className: "hover:scale-105 transition-transform duration-300",
+            },
             <InventoryItem
               name={project.title}
               icon={project.icon}
@@ -37,10 +43,10 @@ const InventoryGrid = () => {
               tech={project.tech}
               link={project.link}
             />
-          </motion.div>
-        ))}
+          )
+        )}
       </div>
-    </div>
+    </>
   );
 };
 

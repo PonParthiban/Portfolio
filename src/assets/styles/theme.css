@@ -1,0 +1,116 @@
+/* Base Styles */
+body {
+  background-color: #0e0e1a; /* Dark RPG theme background */
+  color: #ffffff; /* Default text color */
+  font-family: 'Press Start 2P', sans-serif; /* Optional pixel-style font */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Neon Colors */
+:root {
+  --neon-green: #39ff14;
+  --neon-blue: #00ffff;
+  --neon-red: #ff073a;
+  --gray-dark: #1a1a2e;
+}
+
+/* Utility Classes */
+.neon-border {
+  border: 2px solid var(--neon-green);
+  box-shadow: 0 0 10px var(--neon-green), 0 0 20px var(--neon-green);
+}
+
+.neon-text {
+  color: var(--neon-green);
+  text-shadow: 0 0 5px var(--neon-green), 0 0 10px var(--neon-green);
+}
+
+.neon-hover:hover {
+  box-shadow: 0 0 15px var(--neon-blue), 0 0 30px var(--neon-blue);
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.button-blue {
+  background-color: var(--neon-blue);
+  color: #ffffff;
+}
+
+.button-blue:hover {
+  box-shadow: 0 0 15px var(--neon-blue), 0 0 30px var(--neon-blue);
+  transform: scale(1.1);
+}
+
+.button-green {
+  background-color: var(--neon-green);
+  color: #000000;
+}
+
+.button-green:hover {
+  box-shadow: 0 0 15px var(--neon-green), 0 0 30px var(--neon-green);
+  transform: scale(1.1);
+}
+
+/* Progress Bars */
+.progress-bar {
+  background-color: var(--gray-dark);
+  border-radius: 10px;
+  overflow: hidden;
+  height: 10px;
+  width: 100%;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  transition: width 1s ease-in-out;
+}
+
+.progress-bar-green {
+  background: linear-gradient(90deg, var(--neon-green), #00ff00);
+}
+
+.progress-bar-blue {
+  background: linear-gradient(90deg, var(--neon-blue), #0088ff);
+}
+
+.progress-bar-red {
+  background: linear-gradient(90deg, var(--neon-red), #ff0000);
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--neon-green);
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 5px var(--neon-green), 0 0 10px var(--neon-green);
+}
+
+/* Cards */
+.card {
+  background-color: var(--gray-dark);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--neon-blue), 0 0 30px var(--neon-blue);
+}

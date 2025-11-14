@@ -1,23 +1,30 @@
+/* Root Container */
 #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+  background-color: #0e0e1a; /* Dark RPG theme background */
+  color: #ffffff; /* Default text color */
+  font-family: 'Press Start 2P', sans-serif; /* Optional pixel-style font */
 }
 
+/* Logo Styling */
 .logo {
   height: 6em;
   padding: 1.5em;
   will-change: filter;
-  transition: filter 300ms;
+  transition: filter 300ms, transform 300ms;
 }
 .logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+  filter: drop-shadow(0 0 2em #39ff14aa); /* Neon green glow */
+  transform: scale(1.1); /* Slight scaling effect */
 }
 .logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+  filter: drop-shadow(0 0 2em #61dafbaa); /* React blue glow */
 }
 
+/* Logo Spin Animation */
 @keyframes logo-spin {
   from {
     transform: rotate(0deg);
@@ -26,17 +33,61 @@
     transform: rotate(360deg);
   }
 }
-
 @media (prefers-reduced-motion: no-preference) {
   a:nth-of-type(2) .logo {
     animation: logo-spin infinite 20s linear;
   }
 }
 
+/* Card Styling */
 .card {
   padding: 2em;
+  background-color: #1a1a2e; /* Dark card background */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: transform 300ms, box-shadow 300ms;
+}
+.card:hover {
+  transform: scale(1.05); /* Slight scaling effect */
+  box-shadow: 0 0 15px #39ff14; /* Neon green glow */
 }
 
+/* Utility Classes */
+.neon-text {
+  color: #39ff14; /* Neon green text */
+  text-shadow: 0 0 5px #39ff14, 0 0 10px #39ff14;
+}
+
+.neon-border {
+  border: 2px solid #39ff14; /* Neon green border */
+  box-shadow: 0 0 10px #39ff14, 0 0 20px #39ff14;
+}
+
+.neon-hover:hover {
+  box-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff; /* Neon blue hover glow */
+  transform: scale(1.05);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Read the Docs Link */
 .read-the-docs {
   color: #888;
+  font-size: 0.9rem;
+  transition: color 300ms;
+}
+.read-the-docs:hover {
+  color: #ffffff; /* Brighten text on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+  .logo {
+    height: 4em;
+  }
+  .card {
+    padding: 1.5em;
+  }
 }
